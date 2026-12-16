@@ -498,7 +498,7 @@
         </div>
 
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-500 mb-4 pb-3 border-b border-slate-100">
-          <div>Showing <strong id="pubCount" class="text-navy-900">0</strong> of 34 featured DOI works (selected from <strong>103 documented works</strong>).</div>
+          <div>Showing <strong id="pubCount" class="text-navy-900">0</strong> of 36 featured DOI works (selected from <strong>103 documented works</strong>).</div>
           <div class="flex flex-wrap items-center gap-3">
             <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Al-Ssaftly%2C%20Bassam%20Mahmoud%22&l=list&p=1&s=10&sort=bestmatch" target="_blank" rel="noopener noreferrer" class="font-semibold text-navy-800 hover:text-gold-700 underline">Zenodo Archive ↗</a>
             <span class="text-slate-300">|</span>
@@ -512,6 +512,14 @@
 
         <!-- Publications List -->
         <div id="pubList" class="space-y-3"></div>
+
+        <!-- Automated Daily ORCID & OpenAlex Sync Block -->
+        <div class="mt-8 pt-6 border-t border-slate-200">
+          <h3 class="font-serif text-lg font-bold text-navy-900 mb-3">Latest Auto-Synced Works (ORCID &amp; OpenAlex Live Index)</h3>
+          <!-- AUTO-PUBLICATIONS-START -->
+          <p class="text-sm text-slate-500">Auto-sync ready — run the GitHub Action once to populate live ORCID &amp; OpenAlex records automatically.</p>
+          <!-- AUTO-PUBLICATIONS-END -->
+        </div>
       </div>
     </section>
 
@@ -728,6 +736,10 @@
 
   <script>
     const PUBLICATIONS = [
+      // 2026 ISO 21001:2025 Flagship Working Paper & Open Dataset (Dec 2026)
+      { id: 'p0', cat: 'preprint', year: 2026, title: 'Operationalizing Educational Assessment under ISO 21001:2025 in Higher Education: A PDCA-Aligned Diagnostic Audit Framework and Five-Level Maturity Rubric (AGAM-25)', venue: 'Zenodo Working Paper (Dec 2026)', doi: '10.5281/zenodo.25263069' },
+      { id: 'd0', cat: 'dataset', year: 2026, title: 'AGAM-25: Interactive ISO 21001:2025 Educational Assessment Governance Audit Matrix and Institutional Readiness Calculator for Higher Education', venue: 'Elsevier Mendeley Data V1 (Open Dataset, Dec 2026)', doi: '10.17632/dty76v4kgd.1' },
+
       // 2026 Preprints (Q5-GSE)
       { id: 'p1', cat: 'preprint', year: 2026, title: 'Preserving Educator Agency in Higher Education Quality 5.0: A Behavioural and Institutional Perspective', venue: 'ResearchGate Preprint (Nov 2026)', doi: '10.13140/RG.2.2.13263.65442' },
       { id: 'p2', cat: 'preprint', year: 2026, title: 'Between Standard Requirements and Operational Maturity: A Preliminary Evidence Map and Diagnostic Framework for the ISO 21001:2025 Transition in Higher Education', venue: 'ResearchGate Preprint (2026)', doi: '10.13140/RG.2.2.24509.63205' },
